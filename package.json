@@ -1,0 +1,19 @@
+{
+  "name": "esports-bd",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ESPORTS BD — esports tournament & team management platform (monorepo)",
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "mobile": "npm run start -w @esports-bd/mobile",
+    "mobile:android": "npm run android -w @esports-bd/mobile",
+    "admin": "npm run dev -w @esports-bd/admin",
+    "admin:build": "npm run build -w @esports-bd/admin",
+    "db:test": "bash supabase/tests/run_local.sh"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+# Minimal Supabase CLI config. Run `supabase init` to regenerate the full default file if needed.
+project_id = "esports-bd"
+
+[auth]
+site_url = "http://localhost:5174"
+additional_redirect_urls = ["esportsbd://auth/callback", "esportsbd://auth/reset-password", "http://localhost:5174"]
+enable_signup = true
+
+[auth.email]
+enable_confirmations = true

@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+build/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+android/
+ios/
+supabase/.branches/
+supabase/.temp/
